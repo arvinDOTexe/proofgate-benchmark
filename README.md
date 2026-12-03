@@ -60,4 +60,4 @@ If real-world diff-level testwashing occurs in ~0.3%–1.0% of AI-authored PRs, 
 
 ## Contact
 
-Built by Arvin (`@arvinDOTexe`) — Computer Science student & independent security/verification researcher based in Fredericton, New Brunswick, Canada.
+Built by Arvin (`@arvinDOTexe`) — Electrical Engineering student & independent security/verification researcher based in Fredericton, New Brunswick, Canada.
